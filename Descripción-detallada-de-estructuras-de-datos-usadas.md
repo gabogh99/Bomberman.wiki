@@ -1,1 +1,4 @@
-Inconcluso
+Para la creación del mapa de juego se realizó una matriz definida, la cual tiene un total de 15 filas y 17 columnas. Para la definición de los bloque fijos, y como es común y necesario en todo juego de Bomberman, todo el borde del mapa está compuesto por bloques fijos no destruibles. Además de esto, en las posiciones con coordenadas "x" y "y" pares se ubican bloques fijos de la misma forma. Para la implementación de estos, se recorrió la matriz y se procedió a asignar un valor de 1 a los bloques fijos del mapa. 
+
+Así mismo, recorriendo la matriz de juego, se genera un número aleatorio 0 o 2 y se rellena la matriz con estos. Con la asignación de estos valores se pretende generar los espacios transitables, a los cuales se les da un valor de 0 en la matriz; caso contrario para los destruibles a los cuales se les asigna el valor de 2.
+
