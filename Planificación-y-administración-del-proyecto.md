@@ -90,7 +90,7 @@ El usuario desea ser seguido por los enemigos para aumentar la dificultad del mi
 El usuario desea tener 3 modos de juego diferentes funcionales
 * Modo Jugador vs IA
 * Modo Multijugador local 4 jugadores
-* Modo Multijugador online hasta 8 jugadores
+* Modo cooperativo formando equipos
 
 El usuario desea que los jugadores posean habilidades especiales propias
 * Diseñar habilidades especiales
