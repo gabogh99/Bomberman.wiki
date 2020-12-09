@@ -5,9 +5,9 @@ Inconcluso
 
 ![](https://github.com/gabogh99/Bomberman/blob/main/Documentacion/distribucion.png)
 
-## Descomposición y asignación de tareas
+## Descomposición de historias de usuario y asignación de tareas
 
-Inconcluso
+![](https://github.com/gabogh99/Bomberman/blob/main/Documentacion/userStories.png)
 
 ## Plan de iteraciones
 
