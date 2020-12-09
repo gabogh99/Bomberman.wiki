@@ -24,7 +24,7 @@
 
 ![](https://github.com/gabogh99/Bomberman/blob/main/Documentacion/distribucion.png)
 
-Guiándose por la distribución se puede observar que los componentes básicos del juego como el movimiento, creación del mapa, jugadores, bombas y demás elementos fundamentales que se encuentran ubicados dentro de la primera iteración del proyecto tienen una importancia alta, ya que sin estos el programa no cumple las funciones mínimas que este debe poseer. Además de esto, el funcionamiento del jugador tiene un uso alto ya que en todo momento se tiene el control de este. La utilización de bombas tiene un uso medio, así como la destrucción de los bloques y enemigos, ya que el usuario lo realiza cuando guste, no es un proceso continuo.
+* Guiándose por la distribución se puede observar que los componentes básicos del juego como el movimiento, creación del mapa, jugadores, bombas y demás elementos fundamentales que se encuentran ubicados dentro de la primera iteración del proyecto tienen una importancia alta, ya que sin estos el programa no cumple las funciones mínimas que este debe poseer. Además de esto, el funcionamiento del jugador tiene un uso alto ya que en todo momento se tiene el control de este. La utilización de bombas tiene un uso medio, así como la destrucción de los bloques y enemigos, ya que el usuario lo realiza cuando guste, no es un proceso continuo.
 Por último, la creación de mapa, a pesar de ser una de las partes más importantes del juego, solamente se crea al iniciar una partida nueva, razón por la cual tiene un uso bajo.
 
 
