@@ -8,4 +8,5 @@ Inconcluso
 Inconcluso
 
 ## Asignación de tareas
-Inconcluso
+
+![](https://github.com/gabogh99/Bomberman/blob/main/Documentacion/distribucion.png)
