@@ -41,6 +41,10 @@ Por último, la creación de mapa, a pesar de ser una de las partes más importa
 
 * Para la primera iteración del programa se realizarán los componentes principales del juego como la creación del mapa, los bloques fijo, destruibles y transitables, el jugador y su funcionamiento, y  la creación de las bombas y su funcionamiento para matar enemigos y destruir los bloques que lo permitan.
 
+* En la segunda iteración se procederá a realizar la implementación de las mejoras al destruir bloques y el algoritmo A* mediante el cual sea posible que los enemigos sigan al jugador al cambiar su posición.
+
+* Para la tercera iteración se le agregará a los jugadores habilidades especiales, las cuales podrán ser utilizadas y renovadas según la partida en cuestión; además se replicará lo realizado en un modo de juego para crear dos más de estos.
+
 ## Descomposición de historias de usuario y asignación de tareas
 
 ![](https://github.com/gabogh99/Bomberman/blob/main/Documentacion/userStories.png)
