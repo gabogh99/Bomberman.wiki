@@ -1,5 +1,8 @@
 ## Historias de usuario
-Inconcluso
+
+*El usuario desea controlar el movimiento del jugador con el teclado
+
+*El usuario desea colocar bombas en las zonas transitables del mapa de juego
 
 ## Distribución de historias de usuario por criticalidad 
 
