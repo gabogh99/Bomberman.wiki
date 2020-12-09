@@ -27,11 +27,21 @@
 * Guiándose por la distribución se puede observar que los componentes básicos del juego como el movimiento, creación del mapa, jugadores, bombas y demás elementos fundamentales que se encuentran ubicados dentro de la primera iteración del proyecto tienen una importancia alta, ya que sin estos el programa no cumple las funciones mínimas que este debe poseer. Además de esto, el funcionamiento del jugador tiene un uso alto ya que en todo momento se tiene el control de este. La utilización de bombas tiene un uso medio, así como la destrucción de los bloques y enemigos, ya que el usuario lo realiza cuando guste, no es un proceso continuo.
 Por último, la creación de mapa, a pesar de ser una de las partes más importantes del juego, solamente se crea al iniciar una partida nueva, razón por la cual tiene un uso bajo.
 
+* La obtención de mejores a medida que se destruyen bloques tiene una importancia baja ya que el programa funciona óptimamente sin este y además posee un uso bajo ya que no se obtienen mejoras a menudo.
+
+* Como siguiente user story comprende el seguimiento del jugador por parte de los jugadores. Esta tiene un uso alto porque es realizada de manera constante, sin embargo tiene una importancia media ya que si estos no lo siguen y simplemente realizan movimientos aleatorios el programa cumple su funcionamiento
+
+* La incorporación de tres modos de juegos tiene un uso bajo ya que solo puede ser utilizado uno a la vez, sin embargo tiene una importancia media debido a que en cada uno hay implementaciones que hacen atractivo el juego para el usuario.
+
+* Como última historia de usuario, el poseer habilidades especiales propias tiene una importancia baja porque aporta poco al funcionamiento del juego, sin embargo tiene un uso alto ya que los jugadores hacen uso de sus habilidades durante todo el tiempo de juego.
+
+## Plan de iteraciones
+
+![](https://github.com/gabogh99/Bomberman/blob/main/Documentacion/Iteraciones.png)
+
+* Para la primera iteración del programa se realizarán los componentes principales del juego como la creación del mapa, los bloques fijo, destruibles y transitables, el jugador y su funcionamiento, y  la creación de las bombas y su funcionamiento para matar enemigos y destruir los bloques que lo permitan.
 
 ## Descomposición de historias de usuario y asignación de tareas
 
 ![](https://github.com/gabogh99/Bomberman/blob/main/Documentacion/userStories.png)
 
-## Plan de iteraciones
-
-![](https://github.com/gabogh99/Bomberman/blob/main/Documentacion/Iteraciones.png)
