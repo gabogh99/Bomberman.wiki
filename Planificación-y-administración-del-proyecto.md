@@ -47,5 +47,51 @@ Por último, la creación de mapa, a pesar de ser una de las partes más importa
 
 ## Descomposición de historias de usuario y asignación de tareas
 
+**Asignación de Tareas**
 ![](https://github.com/gabogh99/Bomberman/blob/main/Documentacion/userStories.png)
 
+**Descomposición historias de usuario en tareas**
+
+El usuario desea que el programa genera un mapa de juego
+* Crear la matriz principal
+* Ambientación del mapa (imágenes)
+
+El usuario desea controlar el movimiento del jugador con el teclado
+* Set de teclas para el jugador 1
+* Set de teclas para el jugador 2
+* Set de teclas para el jugador 3
+* Set de teclas para el jugador 4
+* Manipulación del personaje con su respectivo set de teclas
+
+El usuario desea colocar bombas en las zonas transitables del mapa de juego
+* Crear clase bomba
+* Implementar explosión de la bomba
+* Funcionamiento para que el personaje pueda colocar la bomba
+
+El usuario desea destruir los bloques destruibles con bombas
+* Crear bloques destruibles
+* Función destruir bloques
+
+El usuario desea matar a sus enemigos y otros jugadores con bomba
+* Implementar enemigos
+* Implementación modo multijugador
+* Método matar a los otros personajes mediante bomba
+* Animación de la muerte
+
+El usuario desea obtener mejoras a medida que destruye los bloques
+* Inventar mejoras de acuerdo al nivel
+* Hacer que las mejoras se encuentras distribuidas al azar en el mapa
+* Crear función obtener y aplicar mejora
+
+El usuario desea ser seguido por los enemigos para aumentar la dificultad del mismo
+* Implementación algoritmo A*
+* Método para ejecutar algoritmo cada cierto tiempo
+
+El usuario desea tener 3 modos de juego diferentes funcionales
+* Modo Jugador vs IA
+* Modo Multijugador local 4 jugadores
+* Modo Multijugador online hasta 8 jugadores
+
+El usuario desea que los jugadores posean habilidades especiales propias
+* Diseñar habilidades especiales
+* Implementar habilidades especiales
